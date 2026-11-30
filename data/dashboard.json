@@ -2,7 +2,7 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-11-30",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
@@ -7249,7 +7249,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.207532
+          "value": 3.176478
         }
       ],
       "source_name": "ECB Data Portal",
@@ -8328,7 +8328,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.474092
+          "value": 3.445663
         }
       ],
       "source_name": "ECB Data Portal",
@@ -9407,7 +9407,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.92353
+          "value": 3.910706
         }
       ],
       "source_name": "ECB Data Portal",
@@ -10486,7 +10486,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 4.36727
+          "value": 4.370152
         }
       ],
       "source_name": "ECB Data Portal",
@@ -11565,7 +11565,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.715998
+          "value": 0.734228
         }
       ],
       "threshold": 0,
@@ -15898,10 +15898,6 @@
       "source": "live",
       "values": [
         {
-          "date": "2023-11-01",
-          "value": 4.32
-        },
-        {
           "date": "2023-12-01",
           "value": 3.96
         },
@@ -17226,7 +17222,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.030748
+          "value": 3.015663
         }
       ],
       "source": "live",
@@ -18304,7 +18300,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.052845
+          "value": 3.044764
         }
       ],
       "source": "live",
@@ -19382,7 +19378,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.305334
+          "value": 3.305089
         }
       ],
       "source": "live",
@@ -20460,7 +20456,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.59631
+          "value": 3.615622
         }
       ],
       "source": "live",
@@ -21090,7 +21086,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.07
+          "value": 3.06
         }
       ],
       "source": "live",
@@ -22072,7 +22068,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.11
+          "value": 3.1
         }
       ],
       "source": "live",
@@ -23290,7 +23286,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.29
+          "value": 3.26
         }
       ],
       "source": "live",
@@ -24592,7 +24588,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.69
+          "value": 3.66
         }
       ],
       "source": "live",
@@ -25668,7 +25664,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.274586
+          "value": 0.289426
         }
       ],
       "source": "berekend",
