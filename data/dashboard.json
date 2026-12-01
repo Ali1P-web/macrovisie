@@ -2,7 +2,7 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-01",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
@@ -418,7 +418,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "pmiServices": {
       "label": "PMI Services",
@@ -795,7 +795,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "pmiComposite": {
       "label": "PMI Composite",
@@ -1172,7 +1172,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "gdp": {
       "label": "BBP-groei",
@@ -1611,7 +1611,7 @@
       ],
       "source_name": "Eurostat · namq_10_gdp · EA20 · ",
       "data_quality": true,
-      "age_months": 4,
+      "age_months": 5,
       "freshness": "verouderd"
     },
     "unemployment": {
@@ -1985,7 +1985,7 @@
           "value": 6.15
         }
       ],
-      "age_months": 4,
+      "age_months": 5,
       "freshness": "verouderd"
     },
     "wages": {
@@ -2359,7 +2359,7 @@
           "value": 4.71
         }
       ],
-      "age_months": 4,
+      "age_months": 5,
       "freshness": "verouderd"
     },
     "cpi": {
@@ -3611,6 +3611,10 @@
         {
           "date": "2026-10-01",
           "value": 4.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.7
         }
       ],
       "source_name": "Eurostat · prc_hicp_minr · EA21 · TOTAL",
@@ -4867,6 +4871,10 @@
         {
           "date": "2026-10-01",
           "value": 2.6
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2.4
         }
       ],
       "source_name": "Eurostat · prc_hicp_minr · EA21 · TOT_X_NRG_FOOD",
@@ -6171,6 +6179,10 @@
         {
           "date": "2026-11-01",
           "value": 2.5
+        },
+        {
+          "date": "2026-12-01",
+          "value": 2.5
         }
       ],
       "source_name": "ECB Data Portal",
@@ -7249,11 +7261,11 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.176478
+          "value": 3.167941
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "yield5y": {
@@ -8328,11 +8340,11 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.445663
+          "value": 3.41858
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "yield10y": {
@@ -9407,11 +9419,11 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.910706
+          "value": 3.881258
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "yield30y": {
@@ -10486,11 +10498,11 @@
         },
         {
           "date": "2026-11-01",
-          "value": 4.370152
+          "value": 4.383048
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "yieldCurve": {
@@ -11565,12 +11577,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.734228
+          "value": 0.713317
         }
       ],
       "threshold": 0,
       "source_name": "10Y min 2Y",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "realYield": {
@@ -12825,7 +12837,11 @@
         },
         {
           "date": "2025-12-01",
-          "value": 1.34473
+          "value": 1.24473
+        },
+        {
+          "date": "2026-01-01",
+          "value": 1.52096
         },
         {
           "date": "2026-02-01",
@@ -12865,7 +12881,7 @@
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 2,
       "freshness": "actueel"
     },
     "breakeven": {
@@ -13896,7 +13912,11 @@
         },
         {
           "date": "2025-12-01",
-          "value": 1.977915
+          "value": 2.077915
+        },
+        {
+          "date": "2026-01-01",
+          "value": 1.729184
         },
         {
           "date": "2026-02-01",
@@ -13936,7 +13956,7 @@
         }
       ],
       "source_name": "Niet-verhandelbare afleiding",
-      "age_months": 1,
+      "age_months": 2,
       "freshness": "actueel"
     },
     "m3": {
@@ -15235,7 +15255,7 @@
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 2,
       "freshness": "actueel"
     },
     "ecbBalance": {
@@ -15886,7 +15906,7 @@
         },
         {
           "date": "2026-W4-01",
-          "value": 5923.063
+          "value": 5917.48
         }
       ],
       "source_name": "ECB Data Portal"
@@ -16045,7 +16065,7 @@
       "source_name": "FRED · ICE BofA Euro High Yield OAS · BAMLHE00EHYIOAS",
       "freshness": "actueel",
       "data_quality": true,
-      "age_months": 0
+      "age_months": 1
     },
     "oisCuts3m": {
       "values": [
@@ -16060,7 +16080,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "oisCuts6m": {
       "values": [
@@ -16075,7 +16095,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "oisCuts12m": {
       "values": [
@@ -16090,7 +16110,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "marketInflation5y5y": {
       "values": [
@@ -16105,7 +16125,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "consensusPmi": {
       "values": [
@@ -16120,7 +16140,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "consensusCoreCpi": {
       "values": [
@@ -16135,7 +16155,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "consensusEcbBp": {
       "values": [
@@ -16150,7 +16170,7 @@
       "source_name": "data/manual.csv",
       "freshness": "verouderd",
       "data_quality": true,
-      "age_months": 4
+      "age_months": 5
     },
     "aaaYield2y": {
       "label": "AAA-eurozone spotrate 2 jaar",
@@ -17222,12 +17242,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.015663
+          "value": 3.02453
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "aaaYield5y": {
@@ -18300,12 +18320,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.044764
+          "value": 3.048997
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "aaaYield10y": {
@@ -19378,12 +19398,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.305089
+          "value": 3.309014
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "aaaYield30y": {
@@ -20456,12 +20476,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.615622
+          "value": 3.631036
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "bund2y": {
@@ -21087,6 +21107,10 @@
         {
           "date": "2026-11-01",
           "value": 3.06
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.08
         }
       ],
       "source": "live",
@@ -22069,6 +22093,10 @@
         {
           "date": "2026-11-01",
           "value": 3.1
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.12
         }
       ],
       "source": "live",
@@ -23287,6 +23315,10 @@
         {
           "date": "2026-11-01",
           "value": 3.26
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.28
         }
       ],
       "source": "live",
@@ -24589,6 +24621,10 @@
         {
           "date": "2026-11-01",
           "value": 3.66
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.7
         }
       ],
       "source": "live",
@@ -25664,12 +25700,12 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.289426
+          "value": 0.284484
         }
       ],
       "source": "berekend",
       "source_name": "AAA 10Y min AAA 2Y",
-      "age_months": 0,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "inflationProxy": {
@@ -26698,7 +26734,11 @@
         },
         {
           "date": "2025-12-01",
-          "value": 1.977915
+          "value": 2.077915
+        },
+        {
+          "date": "2026-01-01",
+          "value": 1.729184
         },
         {
           "date": "2026-02-01",
@@ -26739,7 +26779,7 @@
       ],
       "source": "berekend",
       "source_name": "ECB nominale benchmark min ECB reële benchmark",
-      "age_months": 1,
+      "age_months": 2,
       "freshness": "actueel"
     }
   }
