@@ -2,7 +2,7 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-03",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
@@ -7262,10 +7262,14 @@
         {
           "date": "2026-11-01",
           "value": 3.167941
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.212078
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "yield5y": {
@@ -8341,10 +8345,14 @@
         {
           "date": "2026-11-01",
           "value": 3.41858
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.458043
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "yield10y": {
@@ -9420,10 +9428,14 @@
         {
           "date": "2026-11-01",
           "value": 3.881258
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.91776
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "yield30y": {
@@ -10499,10 +10511,14 @@
         {
           "date": "2026-11-01",
           "value": 4.383048
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.406092
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "yieldCurve": {
@@ -11578,11 +11594,15 @@
         {
           "date": "2026-11-01",
           "value": 0.713317
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.705682
         }
       ],
       "threshold": 0,
       "source_name": "10Y min 2Y",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "realYield": {
@@ -12878,10 +12898,14 @@
         {
           "date": "2026-10-01",
           "value": 0.17379
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.31023
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 2,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "breakeven": {
@@ -13953,10 +13977,14 @@
         {
           "date": "2026-10-01",
           "value": 3.85944
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.571028
         }
       ],
       "source_name": "Niet-verhandelbare afleiding",
-      "age_months": 2,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "m3": {
@@ -16060,12 +16088,16 @@
         {
           "date": "2026-11-01",
           "value": 3.59
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.51
         }
       ],
       "source_name": "FRED · ICE BofA Euro High Yield OAS · BAMLHE00EHYIOAS",
       "freshness": "actueel",
       "data_quality": true,
-      "age_months": 1
+      "age_months": 0
     },
     "oisCuts3m": {
       "values": [
@@ -17243,11 +17275,15 @@
         {
           "date": "2026-11-01",
           "value": 3.02453
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.073256
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "aaaYield5y": {
@@ -18321,11 +18357,15 @@
         {
           "date": "2026-11-01",
           "value": 3.048997
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.089236
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "aaaYield10y": {
@@ -19399,11 +19439,15 @@
         {
           "date": "2026-11-01",
           "value": 3.309014
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.345438
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "aaaYield30y": {
@@ -20477,11 +20521,15 @@
         {
           "date": "2026-11-01",
           "value": 3.631036
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.659997
         }
       ],
       "source": "live",
       "source_name": "ECB Data Portal",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "bund2y": {
@@ -21110,7 +21158,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.08
+          "value": 3.14
         }
       ],
       "source": "live",
@@ -22096,7 +22144,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.12
+          "value": 3.18
         }
       ],
       "source": "live",
@@ -23318,7 +23366,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.28
+          "value": 3.33
         }
       ],
       "source": "live",
@@ -24624,7 +24672,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.7
+          "value": 3.74
         }
       ],
       "source": "live",
@@ -25701,11 +25749,15 @@
         {
           "date": "2026-11-01",
           "value": 0.284484
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.272182
         }
       ],
       "source": "berekend",
       "source_name": "AAA 10Y min AAA 2Y",
-      "age_months": 1,
+      "age_months": 0,
       "freshness": "actueel"
     },
     "inflationProxy": {
@@ -26775,11 +26827,15 @@
         {
           "date": "2026-10-01",
           "value": 3.85944
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.571028
         }
       ],
       "source": "berekend",
       "source_name": "ECB nominale benchmark min ECB reële benchmark",
-      "age_months": 2,
+      "age_months": 1,
       "freshness": "actueel"
     }
   }
