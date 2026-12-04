@@ -2,14 +2,11 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-04",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
-      "aaaYield10y",
       "aaaYield2y",
-      "aaaYield30y",
-      "aaaYield5y",
       "bund10y",
       "bund2y",
       "bund30y",
@@ -21,9 +18,7 @@
       "cpi",
       "creditSpread",
       "depositRate",
-      "ecbBalance",
       "gdp",
-      "m3",
       "marketInflation5y5y",
       "oisCuts12m",
       "oisCuts3m",
@@ -31,13 +26,18 @@
       "pmiComposite",
       "pmiManufacturing",
       "pmiServices",
-      "realYield",
       "yield10y",
       "yield2y",
       "yield30y",
       "yield5y"
     ],
     "warnings": [
+      "ECB aaaYield5y: HTTP Error 503: Service Temporarily Unavailable",
+      "ECB aaaYield10y: HTTP Error 503: Service Temporarily Unavailable",
+      "ECB aaaYield30y: HTTP Error 503: Service Temporarily Unavailable",
+      "ECB realYield: HTTP Error 503: Service Temporarily Unavailable",
+      "ECB m3: HTTP Error 503: Service Temporarily Unavailable",
+      "ECB ecbBalance: HTTP Error 503: Service Temporarily Unavailable",
       "Eurostat unemployment: filter niet eenduidig toegepast: dimensie age bevat 0 categorieën",
       "Eurostat wages: filter niet eenduidig toegepast: dimensie lcstruct bevat 0 categorieën"
     ]
@@ -7265,7 +7265,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.212078
+          "value": 3.22486
         }
       ],
       "source_name": "ECB Data Portal",
@@ -8348,7 +8348,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.458043
+          "value": 3.463374
         }
       ],
       "source_name": "ECB Data Portal",
@@ -9431,7 +9431,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.91776
+          "value": 3.911295
         }
       ],
       "source_name": "ECB Data Portal",
@@ -10514,7 +10514,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 4.406092
+          "value": 4.374426
         }
       ],
       "source_name": "ECB Data Portal",
@@ -11597,7 +11597,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.705682
+          "value": 0.686435
         }
       ],
       "threshold": 0,
@@ -16091,7 +16091,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.51
+          "value": 3.49
         }
       ],
       "source_name": "FRED · ICE BofA Euro High Yield OAS · BAMLHE00EHYIOAS",
@@ -17278,7 +17278,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.073256
+          "value": 3.088912
         }
       ],
       "source": "live",
@@ -21158,7 +21158,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.14
+          "value": 3.09
         }
       ],
       "source": "live",
@@ -22144,7 +22144,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.18
+          "value": 3.12
         }
       ],
       "source": "live",
@@ -23366,7 +23366,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.33
+          "value": 3.28
         }
       ],
       "source": "live",
@@ -24672,7 +24672,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.74
+          "value": 3.68
         }
       ],
       "source": "live",
@@ -25752,7 +25752,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.272182
+          "value": 0.256526
         }
       ],
       "source": "berekend",
