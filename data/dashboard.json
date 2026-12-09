@@ -2,10 +2,14 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
+      "aaaYield10y",
+      "aaaYield2y",
+      "aaaYield30y",
+      "aaaYield5y",
       "bund10y",
       "bund2y",
       "bund30y",
@@ -17,27 +21,23 @@
       "cpi",
       "creditSpread",
       "depositRate",
+      "ecbBalance",
       "gdp",
+      "m3",
       "marketInflation5y5y",
       "oisCuts12m",
       "oisCuts3m",
       "oisCuts6m",
       "pmiComposite",
       "pmiManufacturing",
-      "pmiServices"
+      "pmiServices",
+      "realYield",
+      "yield10y",
+      "yield2y",
+      "yield30y",
+      "yield5y"
     ],
     "warnings": [
-      "ECB yield2y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB yield5y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB yield10y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB yield30y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB aaaYield2y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB aaaYield5y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB aaaYield10y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB aaaYield30y: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB realYield: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB m3: HTTP Error 503: Service Temporarily Unavailable",
-      "ECB ecbBalance: HTTP Error 503: Service Temporarily Unavailable",
       "Eurostat unemployment: filter niet eenduidig toegepast: dimensie age bevat 0 categorieën",
       "Eurostat wages: filter niet eenduidig toegepast: dimensie lcstruct bevat 0 categorieën"
     ]
@@ -7265,7 +7265,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.157005
+          "value": 3.13049
         }
       ],
       "source_name": "ECB Data Portal",
@@ -8348,7 +8348,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.401882
+          "value": 3.357674
         }
       ],
       "source_name": "ECB Data Portal",
@@ -9431,7 +9431,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.838722
+          "value": 3.793625
         }
       ],
       "source_name": "ECB Data Portal",
@@ -10514,7 +10514,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 4.3382
+          "value": 4.257495
         }
       ],
       "source_name": "ECB Data Portal",
@@ -11597,7 +11597,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.681717
+          "value": 0.663135
         }
       ],
       "threshold": 0,
@@ -12901,7 +12901,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.3102
+          "value": 0.31002
         }
       ],
       "source_name": "ECB Data Portal",
@@ -13980,7 +13980,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.571058
+          "value": 3.571238
         }
       ],
       "source_name": "Niet-verhandelbare afleiding",
@@ -15934,7 +15934,7 @@
         },
         {
           "date": "2026-W4-01",
-          "value": 5917.48
+          "value": 5891.667
         }
       ],
       "source_name": "ECB Data Portal"
@@ -16091,7 +16091,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.57
+          "value": 3.59
         }
       ],
       "source_name": "FRED · ICE BofA Euro High Yield OAS · BAMLHE00EHYIOAS",
@@ -17278,7 +17278,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.044148
+          "value": 2.986577
         }
       ],
       "source": "live",
@@ -18360,7 +18360,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.061281
+          "value": 2.986773
         }
       ],
       "source": "live",
@@ -19442,7 +19442,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.308939
+          "value": 3.229206
         }
       ],
       "source": "live",
@@ -20524,7 +20524,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.631391
+          "value": 3.548174
         }
       ],
       "source": "live",
@@ -21158,7 +21158,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.03
+          "value": 3.0
         }
       ],
       "source": "live",
@@ -22144,7 +22144,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.05
+          "value": 3.01
         }
       ],
       "source": "live",
@@ -23366,7 +23366,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.21
+          "value": 3.17
         }
       ],
       "source": "live",
@@ -24672,7 +24672,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.62
+          "value": 3.59
         }
       ],
       "source": "live",
@@ -25752,7 +25752,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.264791
+          "value": 0.242629
         }
       ],
       "source": "berekend",
@@ -26830,7 +26830,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.571058
+          "value": 3.571238
         }
       ],
       "source": "berekend",
