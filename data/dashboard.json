@@ -2,7 +2,7 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
@@ -19,7 +19,6 @@
       "consensusPmi",
       "coreCpi",
       "cpi",
-      "creditSpread",
       "depositRate",
       "ecbBalance",
       "gdp",
@@ -39,7 +38,8 @@
     ],
     "warnings": [
       "Eurostat unemployment: filter niet eenduidig toegepast: dimensie age bevat 0 categorieën",
-      "Eurostat wages: filter niet eenduidig toegepast: dimensie lcstruct bevat 0 categorieën"
+      "Eurostat wages: filter niet eenduidig toegepast: dimensie lcstruct bevat 0 categorieën",
+      "FRED creditSpread: HTTP Error 403: Forbidden"
     ]
   },
   "series": {
@@ -21162,7 +21162,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 2.97
+          "value": 3.03
         }
       ],
       "source": "live",
@@ -22148,7 +22148,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 2.97
+          "value": 3.0
         }
       ],
       "source": "live",
@@ -23370,7 +23370,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.14
+          "value": 3.18
         }
       ],
       "source": "live",
@@ -24676,7 +24676,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.61
+          "value": 3.64
         }
       ],
       "source": "live",
