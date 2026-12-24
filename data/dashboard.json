@@ -2,14 +2,11 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-24",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
-      "aaaYield10y",
-      "aaaYield2y",
       "aaaYield30y",
-      "aaaYield5y",
       "bund10y",
       "bund2y",
       "bund30y",
@@ -34,10 +31,13 @@
       "realYield",
       "yield10y",
       "yield2y",
-      "yield30y",
       "yield5y"
     ],
     "warnings": [
+      "ECB yield30y: The read operation timed out",
+      "ECB aaaYield2y: The read operation timed out",
+      "ECB aaaYield5y: The read operation timed out",
+      "ECB aaaYield10y: The read operation timed out",
       "Eurostat unemployment: filter niet eenduidig toegepast: dimensie age bevat 0 categorieën",
       "Eurostat wages: filter niet eenduidig toegepast: dimensie lcstruct bevat 0 categorieën"
     ]
@@ -7265,7 +7265,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.157992
+          "value": 3.178596
         }
       ],
       "source_name": "ECB Data Portal",
@@ -8348,7 +8348,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.399793
+          "value": 3.422022
         }
       ],
       "source_name": "ECB Data Portal",
@@ -9431,7 +9431,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.876008
+          "value": 3.896543
         }
       ],
       "source_name": "ECB Data Portal",
@@ -11597,7 +11597,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.718016
+          "value": 0.717947
         }
       ],
       "threshold": 0,
@@ -16095,7 +16095,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.55
+          "value": 3.54
         }
       ],
       "source_name": "FRED · ICE BofA Euro High Yield OAS · BAMLHE00EHYIOAS",
@@ -20528,7 +20528,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.665046
+          "value": 3.678208
         }
       ],
       "source": "live",
