@@ -2,7 +2,7 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
@@ -7265,7 +7265,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.177232
+          "value": 3.166352
         }
       ],
       "source_name": "ECB Data Portal",
@@ -8348,7 +8348,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.425104
+          "value": 3.438028
         }
       ],
       "source_name": "ECB Data Portal",
@@ -9431,7 +9431,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.896235
+          "value": 3.918369
         }
       ],
       "source_name": "ECB Data Portal",
@@ -10514,7 +10514,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 4.456019
+          "value": 4.488783
         }
       ],
       "source_name": "ECB Data Portal",
@@ -11597,7 +11597,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.719003
+          "value": 0.752017
         }
       ],
       "threshold": 0,
@@ -12901,7 +12901,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 0.3102
+          "value": 0.31018
         }
       ],
       "source_name": "ECB Data Portal",
@@ -13980,7 +13980,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.571058
+          "value": 3.571078
         }
       ],
       "source_name": "Niet-verhandelbare afleiding",
@@ -17282,7 +17282,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.022015
+          "value": 3.004994
         }
       ],
       "source": "live",
@@ -18364,7 +18364,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.04027
+          "value": 3.041918
         }
       ],
       "source": "live",
@@ -19446,7 +19446,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.29995
+          "value": 3.309415
         }
       ],
       "source": "live",
@@ -20528,7 +20528,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.67343
+          "value": 3.695896
         }
       ],
       "source": "live",
@@ -21162,7 +21162,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.06
+          "value": 3.09
         }
       ],
       "source": "live",
@@ -22148,7 +22148,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.09
+          "value": 3.12
         }
       ],
       "source": "live",
@@ -23370,7 +23370,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.27
+          "value": 3.32
         }
       ],
       "source": "live",
@@ -24676,7 +24676,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.75
+          "value": 3.79
         }
       ],
       "source": "live",
@@ -25756,7 +25756,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.277935
+          "value": 0.304421
         }
       ],
       "source": "berekend",
@@ -26834,7 +26834,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 3.571058
+          "value": 3.571078
         }
       ],
       "source": "berekend",
