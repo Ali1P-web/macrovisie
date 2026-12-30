@@ -2,7 +2,7 @@
   "meta": {
     "name": "MacroVisie",
     "version": "10.1.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "mode": "web",
     "methodology": "v10.1: geverifieerde HICP, OIS 3/6/12 maanden, Euro High Yield OAS en Nederlandse notatie",
     "successful_updates": [
@@ -7265,7 +7265,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.166352
+          "value": 3.191169
         }
       ],
       "source_name": "ECB Data Portal",
@@ -8348,7 +8348,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.438028
+          "value": 3.453307
         }
       ],
       "source_name": "ECB Data Portal",
@@ -9431,7 +9431,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.918369
+          "value": 3.950724
         }
       ],
       "source_name": "ECB Data Portal",
@@ -10514,7 +10514,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 4.488783
+          "value": 4.507071
         }
       ],
       "source_name": "ECB Data Portal",
@@ -11597,7 +11597,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.752017
+          "value": 0.759555
         }
       ],
       "threshold": 0,
@@ -15203,7 +15203,7 @@
         },
         {
           "date": "2025-03-01",
-          "value": 3.426944
+          "value": 3.426943
         },
         {
           "date": "2025-04-01",
@@ -15211,79 +15211,83 @@
         },
         {
           "date": "2025-05-01",
-          "value": 4.071842
+          "value": 4.071843
         },
         {
           "date": "2025-06-01",
-          "value": 3.174278
+          "value": 3.17428
         },
         {
           "date": "2025-07-01",
-          "value": 3.324535
+          "value": 3.324537
         },
         {
           "date": "2025-08-01",
-          "value": 2.96994
+          "value": 2.969942
         },
         {
           "date": "2025-09-01",
-          "value": 2.848696
+          "value": 2.848698
         },
         {
           "date": "2025-10-01",
-          "value": 2.823789
+          "value": 2.82379
         },
         {
           "date": "2025-11-01",
-          "value": 2.94088
+          "value": 2.940883
         },
         {
           "date": "2025-12-01",
-          "value": 2.862455
+          "value": 2.862459
         },
         {
           "date": "2026-01-01",
-          "value": 3.246833
+          "value": 3.265875
         },
         {
           "date": "2026-02-01",
-          "value": 3.018411
+          "value": 3.025591
         },
         {
           "date": "2026-03-01",
-          "value": 3.344899
+          "value": 3.34504
         },
         {
           "date": "2026-04-01",
-          "value": 2.82992
+          "value": 2.82991
         },
         {
           "date": "2026-05-01",
-          "value": 3.101557
+          "value": 3.101533
         },
         {
           "date": "2026-06-01",
-          "value": 3.49939
+          "value": 3.499365
         },
         {
           "date": "2026-07-01",
-          "value": 3.544481
+          "value": 3.544581
         },
         {
           "date": "2026-08-01",
-          "value": 3.3283
+          "value": 3.3284
         },
         {
           "date": "2026-09-01",
-          "value": 3.533119
+          "value": 3.533133
         },
         {
           "date": "2026-10-01",
-          "value": 3.600018
+          "value": 3.600872
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2.682505
         }
       ],
       "source_name": "ECB Data Portal",
-      "age_months": 2,
+      "age_months": 1,
       "freshness": "actueel"
     },
     "ecbBalance": {
@@ -15938,7 +15942,7 @@
         },
         {
           "date": "2026-W5-01",
-          "value": 5905.921
+          "value": 5951.359
         }
       ],
       "source_name": "ECB Data Portal"
@@ -16095,7 +16099,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.52
+          "value": 3.5
         }
       ],
       "source_name": "FRED · ICE BofA Euro High Yield OAS · BAMLHE00EHYIOAS",
@@ -17282,7 +17286,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.004994
+          "value": 3.025973
         }
       ],
       "source": "live",
@@ -18364,7 +18368,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.041918
+          "value": 3.057763
         }
       ],
       "source": "live",
@@ -19446,7 +19450,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.309415
+          "value": 3.338049
         }
       ],
       "source": "live",
@@ -20528,7 +20532,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.695896
+          "value": 3.730567
         }
       ],
       "source": "live",
@@ -21162,7 +21166,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.09
+          "value": 3.06
         }
       ],
       "source": "live",
@@ -22148,7 +22152,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.12
+          "value": 3.1
         }
       ],
       "source": "live",
@@ -23370,7 +23374,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.32
+          "value": 3.3
         }
       ],
       "source": "live",
@@ -24676,7 +24680,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.79
+          "value": 3.78
         }
       ],
       "source": "live",
@@ -25756,7 +25760,7 @@
         },
         {
           "date": "2026-12-01",
-          "value": 0.304421
+          "value": 0.312076
         }
       ],
       "source": "berekend",
